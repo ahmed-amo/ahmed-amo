@@ -64,31 +64,23 @@ I’m currently **available for freelance projects, remote opportunities, and fu
 ---
 ## 📌 Featured Projects
 
-### Aayla — Restaurant Ordering & Booking SaaS 
+### Jawda — Food Delivery APP
 **Laravel • Next.js •React Native• PostgreSQL**
 Delivery Mobile App for restaurants to manage online orders, reservations, menus, customers, and daily operations.
-
-
+https://jawda-delivery.com/en
 ---
-
-### Alkama Cars Company — Import Management System
-**Laravel • React (Inertia.js) • PostgreSQL**
-An internal management system for a car importing company, handling customers, vehicles, customs clearance, payments, and logistics.
-**Live:** https://alkama-cars-company.com/
-
----
-
-### BéBéDome — E-commerce Marketplace
-**Next.js • Laravel • PostgreSQL**
-A modern marketplace featuring product browsing, shopping cart, secure checkout, order management, and an admin dashboard.
-**Live:** https://bebedome-dz.com/
-
----
-### Weliox — Enterprise Billing & Management SaaS
-
+### Weliox — Enterprise Billing & Management B2B SaaS
 NestJS • React • PostgreSQL
 A production-ready SaaS platform for businesses to manage invoices, quotes, payments, expenses, treasury, clients, and financial operations. Designed for multi-user and multi-company workflows with secure, scalable backend architecture.
 Live: https://weliox.pro/
+----
+### Alkama Cars Company ERP — (Car Import Management System)
+**Laravel • React (Inertia.js) • PostgreSQL**
+An internal management system for a car importing company, handling customers, vehicles, customs clearance, payments, and logistics.
+**Live:** https://alkama-cars-company.com/
+---
+
+
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ahmed-amo&color=blue)
 
